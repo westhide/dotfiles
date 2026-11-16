@@ -31,8 +31,8 @@
           };
         };
       };
-      storage.settings = {
-        storage.graphroot = "/ext/podman";
+      storage.rootful.settings.storage = {
+        graphroot = "/ext/podman";
       };
     };
     podman = {
