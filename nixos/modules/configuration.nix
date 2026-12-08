@@ -92,6 +92,10 @@
     envfs.enable = true;
     openssh.enable = true;
     libinput.enable = true;
+    tlp.settings = {
+      STOP_CHARGE_THRESH_BAT0 = 1;
+      PLATFORM_PROFILE_ON_AC = "balanced";
+    };
   };
 
   # Graphics
